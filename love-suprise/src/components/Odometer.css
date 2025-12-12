@@ -1,0 +1,23 @@
+.odometer {
+  display: flex;
+  gap: 6px;
+}
+
+.digit {
+  width: 1ch;
+  height: 1em;
+  overflow: hidden;
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #ff006e;
+}
+
+.digit-strip {
+  transition: transform 0.8s cubic-bezier(.2,.9,.2,1);
+}
+
+.digit-num {
+  height: 1em;
+  line-height: 1em;
+  text-align: center;
+}

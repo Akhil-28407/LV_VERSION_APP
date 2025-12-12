@@ -1,0 +1,47 @@
+.charge-wrap { text-align: center; }
+
+.charge-box {
+  padding: 12px;
+  border-radius: 14px;
+  background: white;
+  width: 200px;
+  margin: auto;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.heart-icon {
+  font-size: 36px;
+  transition: transform 0.2s;
+}
+
+.charged .heart-icon {
+  transform: scale(1.4);
+  animation: pulse 1s infinite alternate;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1.2); }
+  100% { transform: scale(1.4); }
+}
+
+.charge-bar {
+  height: 8px;
+  background: #eee;
+  border-radius: 6px;
+  margin-top: 8px;
+  overflow: hidden;
+}
+
+.charge-fill {
+  height: 100%;
+  background: #ff3399;
+}
+
+.mini-btn {
+  margin-top: 10px;
+  padding: 6px 12px;
+  border-radius: 12px;
+  border: none;
+  background: #ff88c2;
+  color: white;
+}

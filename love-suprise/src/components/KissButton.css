@@ -1,0 +1,23 @@
+.kiss-btn {
+  background: #ff4d94;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 26px;
+  border: none;
+  cursor: pointer;
+}
+
+.kiss-btn:hover { transform: scale(1.05); }
+
+.kiss-emoji {
+  position: fixed;
+  bottom: 80px;
+  font-size: 30px;
+  animation: kissUp 2.5s ease-out forwards;
+  z-index: 20;
+}
+
+@keyframes kissUp {
+  from { transform: translateY(0); opacity: 1; }
+  to { transform: translateY(-350px); opacity: 0; }
+}
